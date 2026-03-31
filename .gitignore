@@ -1,2 +1,4 @@
-﻿__pycache__/
+__pycache__/
 *.pyc
+AGENTS.md
+book_parser/README.md
